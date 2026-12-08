@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/cn/substance-3d-painter/release-notes/know-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-painter/release-notes/know-issues.html"
 breadcrumb-title: ""
 description: 查看Substance 3D Painter的已知问题，了解最新版本中的当前限制和解决方法。
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 已知问题
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 08fc43babcb6f7a9be61508748c4068b6bd0c8b6
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -24,19 +24,27 @@ ht-degree: 0%
 * `[Baking]`按名称后缀解释匹配错误
 * 重新导入后`[Baking]`个Uv接缝未显示
 * `[Baking]`个包含某些设置的类网格伪像
+* 在一个UV 岛上绘画时`[Baking]`笼子几何孔
+* 从笼子模式切换到自动模式时，`[Baking]`绘画消失
+
+* 如果纹理集没有磁贴1001，则使用智能材质时出现`[Engine]`错误
+* `[Engine]`使用正常通道中的仿制工具绘画时颜色转换不正确
+* `[Engine]`几何蒙版在UV边框处显示实例化图层的伪像
+* 重新计算特定图层堆叠时`[Engine]` GPU设备丢失
+* `[Engine]`使用锚点的自定义滤镜中使用用户通道的颜色问题
 
 * `[Substance]`资源中存在多个拼写错误
 * `[Substance]`空格断开可视性条件
 * 某些材料的`[Substance]`预设加载时间过长
 * `[Substance]`无法导入使用方式混合的资源
 
-* 如果纹理集没有磁贴1001，则使用智能材质时出现`[Engine]`错误
-* `[Engine]`使用正常通道中的仿制工具绘画时颜色转换不正确
-* `[Engine]`几何蒙版在UV边框处显示实例化图层的伪像
-
 * `[Color Management]`绑定与未在掩码中使用的生成器不兼容
 * 未正确考虑`[Color Management]`筛选器输出
 * `[Color Management]`个HDR色彩空间转换在Linux上使用ACE生成固定颜色
+
+* `[Mac]` `[OpenPBR]`具有特定子表面半径比例值的视口中的纹理伪像
+* `[Mac]` `[Baking]`笼子绘画的烘焙模式视口出现性能问题
+* 显示设置中来自筛选的`[Mac]`镜像转换偏差不起作用
 
 * `[Shelf]`资源如果放置在具有特定名称的文件夹中，则使用方式不正确
 * `[Shelf]` `[Substance]`生成工具架缩略图时未考虑用户数据
@@ -47,6 +55,9 @@ ht-degree: 0%
 * `[Scripting]` `[Javascript]`在导出函数中指定仿色参数时出现“禁用”拼写错误
 * `[Scripting]` `[Python]` substance_painter.project模块中的各种拼写错误
 
+* `[Export]`个GLTF导出为错误的大小
+* `[Export]`个Sbsar已从使用ASM最终用途的OpenPBR的项目中导出
+
 * `[Path]`Height混合多条路径可能会导致伪影
 * `[Path]`蓝色方形选区可见性问题
 
@@ -56,8 +67,8 @@ ht-degree: 0%
 * `[Viewport]`光标在烘焙模式视口底部滞后
 * `[Viewport]`将多边形填充选区从一个窗口拖动到另一个窗口可能会导致视口滞后
 
-* 在一个UV 岛上绘画时`[Cage Painting]`笼子几何孔
-* Mac上的烘焙模式视口出现`[Cage Painting]`性能问题
+* `[Python]`某些已弃用的函数会引发警告，但不说明它们是谁
+* `[Python]` `[Documentation]`OpenPBR11类中列出的通道名称不正确
 
 * `[gltf]`无法打开通过巴比伦导出器导出的文件
 * `[Displacement]`绘画时出现故障
@@ -79,7 +90,6 @@ ht-degree: 0%
 * `[UV Tile sequence]`位置映射未正确导入
 * `[UVTiles]`Height组合蒙版未使用UV 平铺蒙版刷新
 * `[Import]`无法导入具有“nan”值的obj文件
-* `[Export]`个GLTF导出为错误的大小
 * `[Texture Set]`名称可以为空
 * `[Layer stack]`复制到蒙版开关以进行材质模式
 * 画笔生成器设置中的`[UI]`拼写错误
@@ -101,11 +111,10 @@ ht-degree: 0%
 * `[FBX]`缩放问题
 * 可以将`[Texture set list]`个UV 平铺选为纹理集
 * `[Paint Properties]`在绘画属性窗口中右键单击鼠标时无法打开预设弹出菜单
-* `[MACOS]` `[Subsurface Scattering]`内存噪声，具有一些SS Radius缩放值
-* 显示设置中来自筛选的`[Mac]`镜像转换偏差不起作用
 * 关闭时，即使项目尚未修改，也会显示`[Project]`保存弹出窗口
 * `[Library]` Painter在生成环境图缩略图时可能会卡住
 * `[Windows]` `[Nvidia]`生成画笔和材料预览可能会导致TDR
+* 未识别`[Mesh import]`个不正确的位元
 * 在画笔通道的槽中使用时，将拉伸非方形资源
 * 无法解码substance
 * 非完全叠加的UV可能产生伪像
@@ -124,7 +133,7 @@ ht-degree: 0%
 * 历史记录中不会显示根据上下文工具栏修改的画笔参数
 * 如果已在此会话中删除并重新创建导出预设，则无法重命名或删除该预设
 * 在某些情况下，声道映射不适用于投影工具预览
-* 当“仅按名称匹配”和“仅选定纹理集”为“打开”时，“网格匹配错误”不会忽略其他高位策略
+* 在大型项目上将纹理集分辨率从2k放大到4k会导致通道信息丢失
 
 ## 稳定性
 
@@ -135,4 +144,5 @@ ht-degree: 0%
 * `[Crash]`在功能区中创建超长文本可以崩溃
 * `[Crash]`设备在烘焙中丢失后返回绘画模式
 * `[Crash]`取消映射导出后退出Painter
-* `[Crash]`正在导出网格名中包含一些特殊符号的相机
+* `[Crash]`导出相机名中包含某些特殊符号的网格时可能会导致崩溃
+* `[Crash]`复制内容后重新导入网格

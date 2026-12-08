@@ -4,9 +4,9 @@ description: 查看所有Substance 3D Painter版本之间的更改和更新，�
 title: 所有更改
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 479eb327180dd223bbff362e3f200995565cbcfa
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '40713'
+source-wordcount: '40961'
 ht-degree: 0%
 ---
 
@@ -19,6 +19,35 @@ ht-degree: 0%
 > 要查看可能影响Painter的已知问题，请参阅[专用文档页面](known-issues.md)。
 
 ## 版本12
+
+### 12.2.1
+
+发行日期：**2026/12/08**
+
+摘要： **次要版本**
+
+**已添加：**
+
+* &amp;lbrack；烘焙&amp;rbrack；高多边形匹配错误可视化使用按名称匹配
+
+**已修复：**
+
+* &amp;lbrack；崩溃&amp;rbrack；导出相机名中包含一些特殊符号的网格时可能会导致崩溃
+* &amp;lbrack；崩溃&amp;rbrack；&amp;lbrack；已保存的搜索&amp;rbrack；选择已保存的查询时扩展库列表
+* &amp;lbrack；崩溃&amp;rbrack；删除具有某些特定图层堆叠的图层
+* &amp;lbrack；在一个UV 岛上绘画时烘焙&amp;rbrack；笼子几何孔
+* 从笼子模式切换到自动模式时，&amp;lbrack；烘焙&amp;rbrack；笼子消失
+* 烘焙&amp;lbrack；Mac&amp;rbrack；&amp;lbrack；烘焙模式下的性能问题视口为笼子绘画(&amp;l)
+* &amp;lbrack；Project&amp;rbrack；关闭时会显示保存弹出窗口，即使项目尚未修改也是如此
+* &amp;lbrack；视口&amp;rbrack；光标在烘焙模式视口底部滞后
+* 重新计算特定图层堆叠时丢失GPU引擎(&amp;L)
+* &amp;lbrack；Mac&amp;rbrack；&amp;lbrack；OpenPBR&amp;rbrack；在具有特定子表面半径比例值的视口中纹理伪像
+* 生成环境图缩略图时，Painter可能会卡住&amp;lbrack；Library&amp;rbrack；
+* &amp;lbrack；Windows&amp;rbrack；&amp;lbrack；Nvidia&amp;rbrack；生成画笔和材料预览可能会导致TDR
+* 导出OpenPBR项目/设置时，&amp;lbrack；Export&amp;rbrack；&amp;lbrack；USD&amp;rbrack；防火墙设置始终处于禁用状态
+* &amp;lbrack；Export&amp;rbrack； Sbsar是使用带有ASM用途的OpenPBR最终结果从项目导出的
+* &amp;lbrack；Python&amp;rbrack；OpenPBR更改后迭代通道列表时出现问题
+* &amp;lbrack；Python&amp;rbrack；某些已弃用的函数会引发警告，但不会说明它们是谁
 
 ### 12.2.0
 
